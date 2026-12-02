@@ -1,4 +1,4 @@
-{# Description: Student and teacher sign-up form. Author: Team Left Out (US1) #}
+{# Description: Student and teacher sign-up form. Author: Team Left Out (US1, US2) #}
 {% extends "base.html" %}
 {% block title %}Register | CampusBoard{% endblock %}
 {% block content %}
@@ -27,6 +27,7 @@
         </div>
         <button type="submit">Register</button>
     </form>
+    <p>Already have an account? <a href="{{ url_for('auth.login') }}">Log in</a>.</p>
 </section>
 {% endblock %}
 {% block extra_scripts %}
