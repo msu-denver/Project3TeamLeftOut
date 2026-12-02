@@ -1,0 +1,11 @@
+{# Description: Public welcome page. Author: Team Left Out (US1) #}
+{% extends "base.html" %}
+{% block title %}CampusBoard | Home{% endblock %}
+{% block content %}
+<section class="panel">
+    <p class="eyebrow">Student &amp; teacher message board</p>
+    <h1>Welcome to CampusBoard</h1>
+    <p>A place to ask questions, share ideas, and get help from classmates and teachers.</p>
+    <a class="button" href="{{ url_for('auth.register') }}">Create an account</a>
+</section>
+{% endblock %}
