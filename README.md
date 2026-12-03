@@ -48,6 +48,8 @@ Provide at least one clearly identified white-box test and one clearly identifie
 The final product must be deployed using Docker containerization technology and include all project dependencies frozen in a **requirements.txt** file. Teams seeking the bonus points should implement persistent storage using a database other than SQLite and follow a minimum three-layer architecture (presentation, business logic, and data access). Such projects must be deployed with Docker Compose using at least two containers.
 
 A final progress report must be submitted. The report should include sprint summaries, completed and incomplete user stories, lessons learned, and a burndown chart. An image generated from the burndown chart must be displayed in the repository README.
+# UML Class Diagram
+<img width="1059" height="698" alt="class" src="https://github.com/user-attachments/assets/94d73a23-1d28-43d7-bb6c-be8199e6ad8b" />
 
 # Self and Team Evaluation 
 
